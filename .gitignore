@@ -1,0 +1,35 @@
+# Virtual environment
+venv/
+.env/
+.env.local
+.env.prod
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+
+# Data files
+data/output/*
+!data/output/.gitkeep
+
+# Logs
+*.log
+logs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Excel-файлы (если не хотите их заливать)
+data/input.xlsx
+data/output/*.xlsx
+!data/output/.gitkeep
